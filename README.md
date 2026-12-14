@@ -63,6 +63,11 @@ ai      → LangGraph · prompt eng. · eval
 
 <br/>
 
+<!-- recent-repos:start -->
+<!-- recent-repos:end -->
+
+<br/>
+
 <div align="center">
 <img height="160" src="https://github-readme-stats.vercel.app/api?username=kishan-sip-it&show_icons=true&theme=radical&bg_color=0b0f17&title_color=ffb454&text_color=e8ecf5&icon_color=7c8cff&border_color=1c2434&hide_title=false&rank_icon=percentile" />
 <img height="160" src="https://streak-stats.demolab.com?user=kishan-sip-it&theme=radical&background=0b0f17&stroke=1c2434&ring=ffb454&fire=ffb454&currStreakLabel=e8ecf5&sideLabels=e8ecf5&currStreakNum=e8ecf5&sideNums=e8ecf5&dates=6d7994" />
