@@ -68,11 +68,11 @@ ai      → LangGraph · prompt eng. · eval
 
 | repo | what it is | language | last push |
 |---|---|---|---|
-| **[uptrendify-os](https://github.com/kishan-sip-it/uptrendify-os)** | Digital marketing agencies manage multiple brands/clients simultaneously. Researching a b… | `TypeScript` | 30 Oct 2026 |
-| **[groovy-ai-first-engineer](https://github.com/kishan-sip-it/groovy-ai-first-engineer)** | 30-day AI-first engineer onboarding journey at Groovy Web | `JavaScript` | 15 Sep 2026 |
-| **[groovy-day-02-todo-app](https://github.com/kishan-sip-it/groovy-day-02-todo-app)** | Day 2 AI-First Engineer — TODO app built with React + Node | `JavaScript` | 15 Sep 2026 |
-| **[Aria_inter_ai](https://github.com/kishan-sip-it/Aria_inter_ai)** | — | `TypeScript` | 07 Sep 2026 |
-| **[samaaroh_file](https://github.com/kishan-sip-it/samaaroh_file)** | — | `PHP` | 07 Sep 2026 |
+| **[kindling](https://github.com/kishan-sip-it/kindling)** | — | `TypeScript` | 15 Dec 2026 |
+| **[AIVOA](https://github.com/kishan-sip-it/AIVOA)** | — | `JavaScript` | 14 Dec 2026 |
+| **[taskflow](https://github.com/kishan-sip-it/taskflow)** | Day 2 AI-First Engineer — TODO app built with React + Node | `JavaScript` | 14 Dec 2026 |
+| **[Aria_inter_ai](https://github.com/kishan-sip-it/Aria_inter_ai)** | — | `TypeScript` | 14 Dec 2026 |
+| **[LPFinder](https://github.com/kishan-sip-it/LPFinder)** | — | `JavaScript` | 14 Dec 2026 |
 
 <sub>this list updates itself every day</sub>
 <!-- recent-repos:end -->
