@@ -68,8 +68,8 @@ ai      → LangGraph · prompt eng. · eval
 
 | repo | what it is | language | last push |
 |---|---|---|---|
+| **[LPFinder](https://github.com/kishan-sip-it/LPFinder)** | Missing-person reporting platform. Report someone missing, browse public reports and mana… | `JavaScript` | 25 Dec 2026 |
 | **[portfolio](https://github.com/kishan-sip-it/portfolio)** | My developer portfolio in a retro pixel style. Projects sync from GitHub on every build. | `HTML` | 25 Dec 2026 |
-| **[LPFinder](https://github.com/kishan-sip-it/LPFinder)** | Missing-person reporting platform. Report someone missing, browse public reports and mana… | `JavaScript` | 24 Dec 2026 |
 | **[uptrendify-os](https://github.com/kishan-sip-it/uptrendify-os)** | AI marketing OS for agencies. Run many brands from one workspace: research a brand's webs… | `TypeScript` | 23 Dec 2026 |
 | **[taskflow](https://github.com/kishan-sip-it/taskflow)** | Task board in React and Node. A TODO and Kanban app built on day 2 of the Groovy Web AI-f… | `JavaScript` | 23 Dec 2026 |
 | **[Wavelength](https://github.com/kishan-sip-it/Wavelength)** | Signup wizard, done right. A multi-step onboarding flow: landing, terms, verification, pr… | `JavaScript` | 23 Dec 2026 |
